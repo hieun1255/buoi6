@@ -1,11 +1,73 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="vi">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Website của tôi</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+        }
+
+        .container {
+            text-align: center;
+            padding: 40px;
+            background: rgba(255,255,255,0.15);
+            border-radius: 20px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+
+        button {
+            padding: 12px 30px;
+            border: none;
+            border-radius: 8px;
+            background: white;
+            color: #667eea;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #eee;
+        }
+    </style>
 </head>
 <body>
-    <h1>Hello</h1>
+
+    <div class="container">
+        <h1>Xin chào GitHub!</h1>
+        <p>Đây là website HTML đầu tiên của tôi.</p>
+        <button onclick="hello()">Click vào đây</button>
+    </div>
+
+    <script>
+        function hello() {
+            alert("Git Push thành công!");
+        }
+    </script>
+
 </body>
 </html>
